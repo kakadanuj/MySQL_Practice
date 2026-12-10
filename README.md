@@ -21,13 +21,13 @@ Each file covers one group of topics. Every file is written to be run from top t
 MySQL Command Line Client:
 
 ```
-mysql -u root -p < 02-constraints.sql
+mysql -u root -p < 02-Constraints.sql
 ```
 
 or, inside the client:
 
 ```
-source 02-constraints.sql;
+source 02-Constraints.sql;
 ```
 
 MySQL Workbench: open the file and click the lightning button to run it.
@@ -36,19 +36,19 @@ Tested on MySQL 8.0. All data is made up.
 
 ## Errors I practiced
 
-| Error | Meaning | Where |
-|---|---|---|
-| 1062 | Duplicate entry for a PRIMARY KEY or UNIQUE value | `02-constraints.sql` |
-| 1406 | Data too long for the column | `01-database-and-tables.sql` |
-| 1364 | A NOT NULL column has no value and no default | `02-constraints.sql` |
-| 1452 | Foreign key constraint fails because the parent row is missing | `02-constraints.sql` |
-| 3819 | CHECK constraint is violated | `02-constraints.sql` |
-| 1292 | Incorrect date value | `06-alter-views-indexes-case.sql` |
+| Error | Meaning                                                        | Where                             |
+|-------|----------------------------------------------------------------|-----------------------------------|
+| 1062  | Duplicate entry for a PRIMARY KEY or UNIQUE value              | `02-Constraints.sql`              |
+| 1406  | Data too long for the column                                   | `01-Database_and_Tables.sql`      |
+| 1364  | A NOT NULL column has no value and no default                  | `02-Constraints.sql`              |
+| 1452  | Foreign key constraint fails because the parent row is missing | `02-Constraints.sql`              |
+| 3819  | CHECK constraint is violated                                   | `02-Constraints.sql`              |
+| 1292  | Incorrect date value                                           | `06-Alter_Views_Indexes_Case.sql` |
 
 ## Notes
 
 - Files drop and recreate only the practice tables in the `mysql_practice` database (and `internship_applications` for the last file). They do not touch other databases.
-- `05-transactions-and-privileges.sql` creates a user with the placeholder password `your_password_here` and removes it at the end. Use a strong password in real projects and never commit real passwords.
+- `05-Transactions_and_Privileges.sql` creates a user with the placeholder password `your_password_here` and removes it at the end. Use a strong password in real projects and never commit real passwords.
 - These are personal learning notes and practice code, not company code.
 
 ## What's next
